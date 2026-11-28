@@ -5,6 +5,8 @@
 A fast, lightweight archive manager for Apple Silicon Macs (macOS 14 or later).
 
 ```sh
+brew tap stigern/tap
+brew trust --cask stigern/tap/furar   # Homebrew 7 and later: allow this tap's cask
 brew install --cask stigern/tap/furar
 ```
 

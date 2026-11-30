@@ -1,6 +1,6 @@
 cask "furar" do
-  version "0.2.1"
-  sha256 "67eefc097a7a5927ccb7785a8947bfdac3e6b2fefe2bbd4ea00de2f341630e92"
+  version "0.2.2"
+  sha256 "1af4dad237549fe59ba4cefa15ef27bedb5e0f39f4f8161dd67f2012a8ab6135"
 
   url "https://github.com/Stigern/homebrew-tap/releases/download/furar-v#{version}/FuRAR-#{version}.dmg"
   name "FuRAR"
